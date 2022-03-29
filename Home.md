@@ -3,7 +3,7 @@ Welcome to the the-web-is-for-everyone-chippr.dev wiki!
 🗺 Vind je weg door deze wiki
 
 * [📄 Debriefing](https://github.com/SCNMC/the-web-is-for-everyone-chippr.dev/wiki/📄-Debriefing)
-* [🔎 Analyseren](https://github.com/SCNMC/the-web-is-for-everyone-chippr.dev/wiki%F0%9F%94%8E--Analyseren)
+* [🔎 Analyseren](https://github.com/SCNMC/the-web-is-for-everyone-chippr.dev/wiki/analyseren
 * [✏️ Ontwerpen](https://github.com/SCNMC/the-web-is-for-everyone-chippr.dev/wikiOntwerp)
 * [🔧 Bouwen](https://github.com/SCNMC/the-web-is-for-everyone-chippr.dev/wiki-Bouwen)
 * [📤 Integreren](https://github.com/SCNMC/the-web-is-for-everyone-chippr.dev/wiki--Integreren)
