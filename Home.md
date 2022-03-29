@@ -7,7 +7,7 @@ Welcome to the the-web-is-for-everyone-chippr.dev wiki!
 * [✏️ Ontwerpen](https://github.com/SCNMC/the-web-is-for-everyone-chippr.dev/wiki/Ontwerpen)
 * [🔧 Bouwen](https://github.com/SCNMC/the-web-is-for-everyone-chippr.dev/wiki/Bouwen)
 * [📤 Integreren](https://github.com/SCNMC/the-web-is-for-everyone-chippr.dev/wiki/Integreren)
-* [🔬 Testen](https://github.com/SCNMC/the-web-is-for-everyone-chippr.dev/wiki-Testen)
+* [🔬 Testen](https://github.com/SCNMC/the-web-is-for-everyone-chippr.dev/wiki/Testen)
 * [✅ Feedbacksessies](https://github.com/SCNMC/the-web-is-for-everyone-chippr.dev/wiki-Feedbacksessies)
 
 🗺 Vind je weg door onze applicatie
