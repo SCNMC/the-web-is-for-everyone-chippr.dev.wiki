@@ -3,8 +3,6 @@ Ik ben begonnen door alle pakketten die ik nodig heb te installeren (Node fetch,
 
 Voor alles css bestanden en afbeeldingen heb ik een mapje gemaakt met de naam **"public"**. Deze roep ik aan in "main.js" door gebruik te maken van deze code <img width="247" alt="Schermafbeelding 2022-04-07 om 15 49 24" src="https://user-images.githubusercontent.com/90189750/162214579-850c2e2b-f921-4ea7-a731-c584ceaadf42.png">. Nadat ik dit gedaan had ben ik de data gaan fetchen uit de api. Ik ben begonnen met de overzichtpagina dit heb ik gedaan door deze code te schrijven:
 
-
-
 <img width="635" alt="Schermafbeelding 2022-04-07 om 15 38 53" src="https://user-images.githubusercontent.com/90189750/162212168-2de14359-dab9-4016-b03e-725bdb128534.png">
 
 Hiermee haal ik de projecten van chippr uit de API en render ik dit naar "index". 
