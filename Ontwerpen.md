@@ -1,1 +1,3 @@
-hello
+# Ontwerp
+Voor deze opdracht heb ik de gemaakte overzichtpagina en detailpagina gebruikt. Deze werden al via de client gerenderd alleen was het nu de bedoeling dat dit op de server gedaan werd. 
+Ik heb mij voornamelijk bezig gehouden met het server side renderen en daarom heb ik nog geen aanpassingen gedaan op het ontwerp. Wel ben ik van plan om de indeling een beetje te gaan herontwerpen maar de aanpassingen hiervoor zullen minimaal zijn
