@@ -1,1 +1,2 @@
-hello
+In deze sprint werk ik voor het eerst met Node, ejs en Express. Omdat allemaal nieuw was ben ik gaan analyseren wat ze doen en hoe je dit toepast. Dit heb ik gedaan door een tutorial te volgen op youtube die je stap voor stap uitlegt hoe je dit installeert en dit gebruikt. Door deze tutorial te volgen heb ik een idee gekregen over de basic setups van Node, ejs en Express. 
+Ik heb uiteindelijk mijn index.html ("hello world") bestand kunnen renderen door het volgen van deze stappen. Ook heb ik een idee gekregen hoe Node werkt met de terminal.  
